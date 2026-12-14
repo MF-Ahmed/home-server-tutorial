@@ -322,13 +322,3 @@ Demonstrate Windows movie copy → Jellyfin scan/playback → Immich Android pho
 Reference: https://docs.immich.app/administration/backup-and-restore/
 
 ---
-
-## YouTube edit & publication reminders
-
-- Use real terminal and application footage for results; illustration/mock screenshots are **not** evidence of successful configuration.
-- Place nine numbered chapter cards (3–5 s each); fill real timestamps **after** final export.
-- Video V1 screen recording, V2 chapter/B-roll, V3 labels, A1 voice-over, A2 low-volume licensed music.
-- Redact actual passwords, browser sessions, private addresses and personal photos.
-- Use copyright-permitted demonstration photos, videos and music.
-- **No destructive reinstallation on your working home server.**
-
